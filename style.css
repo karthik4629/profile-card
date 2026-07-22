@@ -1,41 +1,134 @@
-body {
-    font-family: Arial, sans-serif;
-    background-color: #f2f2f2;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    height: 100vh;
-    margin: 0;
-}
-.card {
-    width: 320px;
-    background: white;
-    padding: 20px;
-    border-radius: 10px;
-    text-align: center;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
 }
 
-h2 {
-    color: #333;
+body{
+
+    height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:linear-gradient(135deg,#4facfe,#00f2fe);
+
 }
-button {
-    padding: 10px 20px;
-    background-color: #007BFF;
-    color: white;
-    border: none;
-    border-radius: 5px;
-    cursor: pointer;
-    font-size: 16px;
+
+.card{
+
+    width:350px;
+
+    background:#fff;
+
+    border-radius:20px;
+
+    padding:30px;
+
+    text-align:center;
+
+    box-shadow:0 15px 30px rgba(0,0,0,.25);
+
+    transition:.4s;
+
 }
-button:hover {
-    background-color: #0056b3;
+
+.card:hover{
+
+    transform:translateY(-10px);
+
 }
-#details {
-    display: none;
-    margin-top: 20px;
-    text-align: left;
+
+.profile{
+
+    width:130px;
+
+    height:130px;
+
+    border-radius:50%;
+
+    border:5px solid #00bcd4;
+
+    object-fit:cover;
+
 }
-#details p {
-    margin: 8px 0;
+
+h2{
+
+    margin-top:15px;
+
+    color:#333;
+
+}
+
+.branch{
+
+    color:#666;
+
+    margin-bottom:20px;
+
+}
+
+button{
+
+    background:#007BFF;
+
+    color:white;
+
+    border:none;
+
+    padding:12px 28px;
+
+    border-radius:30px;
+
+    font-size:16px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+button:hover{
+
+    background:#0056b3;
+
+    transform:scale(1.05);
+
+}
+
+#details{
+
+    display:none;
+
+    margin-top:20px;
+
+    text-align:left;
+
+}
+
+#details p{
+
+    margin:12px 0;
+
+    font-size:16px;
+
+}
+
+i{
+
+    color:#007BFF;
+
+    width:25px;
+
+}
+
+hr{
+
+    margin-bottom:15px;
+
 }
